@@ -1,11 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "github>brpaz/renovate-config"
-  ],
+  "extends": ["github>brpaz/renovate-config"],
   "github-actions": {
-    "managerFilePatterns": [
-      "/(^|/)\\.github/workflows/[^/]+\\.ya?ml$/"
-    ]
+    "managerFilePatterns": ["/(^|/)\\.github/workflows/[^/]+\\.ya?ml$/"]
   }
 }
